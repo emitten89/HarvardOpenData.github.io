@@ -42,7 +42,7 @@
     "dot-prop": "^5.3.0",
     "dotenv": "^8.6.0",
     "firebase": "^8.6.8",
-    "gatsby": "^3.8.0",
+    "gatsby": "^5.16.1",
     "gatsby-plugin-client-side-redirect": "^1.1.0",
     "gatsby-plugin-env-variables": "^2.1.0",
     "gatsby-plugin-firebase": "^0.2.0-beta.4",
@@ -56,12 +56,12 @@
     "google-spreadsheet": "^3.0.13",
     "js-search": "^2.0.0",
     "ndjson": "^2.0.0",
-    "netlify-cli": "^2.71.0",
+    "netlify-cli": "^23.15.1",
     "node-fetch": "^2.6.1",
     "plotly.js": "^1.58.4",
     "postcss-import": "^12.0.1",
     "postcss-preset-env": "^6.7.0",
-    "qs": "^6.10.1",
+    "qs": "^6.14.2",
     "react": "^16.13.1",
     "react-chartjs-2": "^2.11.2",
     "react-collapse": "^5.0.1",
@@ -89,7 +89,7 @@
   "devDependencies": {
     "@babel/core": "^7.14.6",
     "@octokit/core": "^3.5.1",
-    "axios": "^0.21.1",
+    "axios": "^0.30.3",
     "babel-eslint": "^10.1.0",
     "cross-env": "^7.0.3",
     "eslint": "^7.29.0",
@@ -102,7 +102,7 @@
     "eslint-plugin-standard": "^4.0.1",
     "netlify-plugin-gatsby-cache": "^0.3.2",
     "postcss": "^8.3.5",
-    "prettier-eslint-cli": "^5.0.1",
+    "prettier-eslint-cli": "^8.0.1",
     "prop-types": "^15.7.2"
   }
 }
